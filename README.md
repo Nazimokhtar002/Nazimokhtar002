@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi there, I'm Nazi Mokhtar! 👋
 
-<!--
-**Nazimokhtar002/Nazimokhtar002** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Front-End Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm Nazi Mokhtar, a beginner Front-End Developer passionate about creating beautiful and responsive websites.
+
+### 🚀 My Skills
+
+- 🌐 HTML5
+- 🎨 CSS3
+- ⚡ JavaScript
+
+### 🛠️ Technologies & Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,vscode,github" alt="My Skills" />
+</p>
+
+### 📌 About Me
+
+- 💻 Interested in Web Development
+- 🌱 Currently improving my Front-End Development skills
+- 🎯 Learning new technologies and building projects
+- 🤝 Open to learning and collaborating
+
+### 📫 Connect With Me
+
+- GitHub: [Nazi Mokhtar](https://github.com/YOUR-USERNAME)
+
+---
+
+⭐ Thanks for visiting my profile!
+
+**Keep Learning, Keep Coding! 🚀**
